@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Happy 5th Wedding Anniversary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:white;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+/* Background Glow */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:100%;
+    height:150%;
+    background:
+    radial-gradient(circle at top left,#ffd70022,transparent 30%),
+    radial-gradient(circle at bottom right,#b8860b22,transparent 30%);
+    z-index:-1;
+}
+
+/* Sections */
+
+section{
+    min-height:100vh;
+    padding:80px 10%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* Intro */
+
+.intro h1{
+    font-size:4rem;
+    color:#ffd700;
+    font-family:'Cinzel',serif;
+    text-shadow:0 0 25px gold;
+    animation:glow 2s infinite alternate;
+}
+
+.intro p{
+    margin-top:20px;
+    max-width:750px;
+    line-height:1.9;
+    color:#ddd;
+    font-size:1.1rem;
+}
+
+/* Buttons */
+
+.btn{
+    margin-top:35px;
+    display:inline-block;
+    padding:15px 40px;
+    border-radius:40px;
+    background:linear-gradient(45deg,#c9a227,#ffd700);
+    color:black;
+    text-decoration:none;
+    font-weight:700;
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(255,215,0,0.5);
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 30px gold;
+}
+
+/* Hero Image */
+
+.hero-image{
+    width:100%;
+    max-width:900px;
+    height:500px;
+    margin-top:40px;
+    border-radius:25px;
+    overflow:hidden;
+    border:3px solid gold;
+    box-shadow:0 0 40px rgba(255,215,0,0.5);
+}
+
+.hero-image img{
+    width:100%;
+    height:150%;
+    object-fit:cover;
+}
+
+/* Memory Cards */
+
+.memory-card{
+    width:100%;
+    max-width:1000px;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,215,0,0.2);
+    border-radius:25px;
+    padding:40px;
+    margin:60px 0;
+    backdrop-filter:blur(12px);
+    box-shadow:0 0 25px rgba(255,215,0,0.15);
+    transition:0.5s;
+}
+
+.memory-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 40px rgba(255,215,0,0.3);
+}
+
+.memory-card h2{
+    color:#ffd700;
+    font-size:2rem;
+    margin-bottom:25px;
+    font-family:'Cinzel',serif;
+}
+
+.memory-card p{
+    color:#ddd;
+    line-height:1.9;
+    font-size:1.05rem;
+}
+
+/* Photo */
+
+.photo{
+    width:100%;
+    height:350px;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:30px;
+    border:2px solid rgba(255,215,0,0.3);
+}
+
+.photo img{
+    width:100%;
+    height:150%;
+    object-fit:cover;
+}
+
+/* Surprise Section */
+
+.surprise{
+    background:linear-gradient(135deg,#111,#000);
+}
+
+.surprise h2{
+    font-size:3rem;
+    color:#ffd700;
+    margin-bottom:20px;
+    font-family:'Cinzel',serif;
+}
+
+.surprise p{
+    max-width:850px;
+    line-height:2;
+    font-size:1.2rem;
+    color:#eee;
+}
+
+/* Ending */
+
+.ending h1{
+    font-size:4rem;
+    color:#ffd700;
+    font-family:'Cinzel',serif;
+    text-shadow:0 0 25px gold;
+}
+
+.ending p{
+    margin-top:20px;
+    max-width:850px;
+    line-height:2;
+    color:#ddd;
+    font-size:1.2rem;
+}
+
+/* Confetti */
+
+.confetti{
+    position:fixed;
+    top:-10px;
+    width:10px;
+    height:10px;
+    background:gold;
+    opacity:0.7;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+    }
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px gold;
+    }
+    to{
+        text-shadow:0 0 35px gold,0 0 60px gold;
+    }
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .intro h1,
+    .ending h1{
+        font-size:2.5rem;
+    }
+
+    .hero-image{
+        height:300px;
+    }
+
+    .photo{
+        height:240px;
+    }
+
+    .memory-card{
+        padding:25px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= INTRO ================= -->
+
+<section class="intro" id="home">
+
+    <h1>Happy 5th Wedding Anniversary Hari & Deepu</h1>
+
+    <p>
+        Celebrating a beautiful journey of love, memories,
+        togetherness, and happiness since
+        <strong>28 May 2021</strong>.
+    </p>
+
+    <a href="#welcome" class="btn">ENTER</a>
+
+</section>
+
+<!-- ================= WELCOME ================= -->
+
+<section id="welcome">
+
+    <h1 style="font-size:3rem;color:#ffd700;font-family:'Cinzel',serif;">
+        Welcome To Your Love Story
+    </h1>
+
+    <div class="hero-image">
+        <!-- Replace with your image -->
+        <img src="first.jpg" alt="">
+    </div>
+
+    <a href="#wedding" class="btn">CONTINUE</a>
+
+</section>
+
+<!-- ================= TIMELINE ================= -->
+
+<section id="timeline">
+
+    <!-- Wedding -->
+
+    <div class="memory-card" id="wedding">
+
+        <h2>💍 Wedding — 28 May 2021</h2>
+
+        <div class="photo">
+            <img src="second.jpg" alt="">
+        </div>
+
+        <p>
+            The beginning of a forever journey.
+            A magical day where two hearts united
+            with love, trust, dreams, and endless promises.
+        </p>
+
+        <a href="#first" class="btn">Continue ➜</a>
+
+    </div>
+
+    <!-- 1st Anniversary -->
+
+    <div class="memory-card" id="first">
+
+        <h2>🌸 1st Anniversary — 2022</h2>
+
+        <div class="photo">
+            <img src="third.jpg" alt="">
+        </div>
+
+        <p>
+            One year of togetherness filled with happiness,
+            understanding, laughter, and beautiful memories.
+            Your bond grew stronger with every passing day.
+        </p>
+
+        <a href="#second" class="btn">Continue ➜</a>
+
+    </div>
+
+    <!-- 2nd Anniversary -->
+
+    <div class="memory-card" id="second">
+
+        <h2>✨ 2nd Anniversary — 2023</h2>
+
+        <div class="photo">
+            <img src="four.jpg" alt="">
+        </div>
+
+        <p>
+            Two wonderful years of love and companionship.
+            Every smile shared together became another
+            precious memory in your beautiful story.
+        </p>
+
+        <a href="#third" class="btn">Continue ➜</a>
+
+    </div>
+
+    <!-- 3rd Anniversary -->
+
+    <div class="memory-card" id="third">
+
+        <h2>❤️ 3rd Anniversary — 2024</h2>
+
+        <div class="photo">
+            <img src="five.jpg" alt="">
+        </div>
+
+        <p>
+            Three years of endless support, care,
+            and unconditional love.
+            Your relationship became stronger,
+            deeper, and more inspiring than ever.
+        </p>
+
+        <a href="#fourth" class="btn">Continue ➜</a>
+
+    </div>
+
+    <!-- 4th Anniversary -->
+
+    <div class="memory-card" id="fourth">
+
+        <h2>👨‍👩‍👦 4th Anniversary — 2025</h2>
+
+        <div class="photo">
+            <img src="six.jpg" alt="">
+        </div>
+
+        <p>
+            This anniversary became even more special
+            because your love story welcomed
+            a precious baby boy just 26 days before
+            your 4th anniversary.
+            From soulmates to beautiful parents,
+            your family journey began with endless joy and blessings.
+        </p>
+
+        <a href="#fifth" class="btn">Continue ➜</a>
+
+    </div>
+
+    <!-- 5th Anniversary -->
+
+    <div class="memory-card" id="fifth" style="border:2px solid gold;">
+
+        <h2>🎉 5th Anniversary — 2026</h2>
+
+        <div class="photo">
+            <img src="sev.jpg" alt="">
+        </div>
+
+        <p>
+            Five unforgettable years of love,
+            friendship, support, and beautiful memories.
+            Today your journey shines brighter than ever —
+            as loving partners and wonderful parents.
+            May your future be filled with endless happiness,
+            prosperity, peace, and everlasting love.
+        </p>
+
+        <a href="#surprise" class="btn">Continue ➜</a>
+
+    </div>
+
+</section>
+
+<!-- ================= SURPRISE ================= -->
+
+<section class="surprise" id="surprise">
+
+    <h2>🎁 A Special Message</h2>
+
+    <p>
+        True love grows stronger with time.
+        Through every smile, every challenge,
+        every dream, and every beautiful memory,
+        your bond has become more precious than ever.
+        May your hearts always stay connected forever.
+    </p>
+
+    <a href="#ending" class="btn">Final Surprise ✨</a>
+
+</section>
+
+<!-- ================= ENDING ================= -->
+
+<section class="ending" id="ending">
+
+    <h1>Happy 5th Anniversary ✨</h1>
+
+    <p>
+        Wishing you both a lifetime filled with love,
+        laughter, happiness, success, and beautiful moments.
+        May your family continue to shine with endless blessings
+        and everlasting togetherness.
+    </p>
+
+</section>
+
+<!-- ================= CONFETTI ================= -->
+
+<script>
+
+for(let i=0;i<150;i++){
+
+    let confetti=document.createElement('div');
+
+    confetti.classList.add('confetti');
+
+    confetti.style.left=Math.random()*100+'vw';
+
+    confetti.style.animationDuration=
+    (Math.random()*3+3)+'s';
+
+    confetti.style.opacity=Math.random();
+
+    confetti.style.background=
+    ['#ffd700','#fff','#ffcc00','#fff8dc']
+    [Math.floor(Math.random()*4)];
+
+    confetti.style.width=
+    confetti.style.height=
+    (Math.random()*8+5)+'px';
+
+    document.body.appendChild(confetti);
+}
+
+</script>
+
+</body>
+</html>
